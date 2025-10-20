@@ -1,6 +1,4 @@
-Interview Guide: Product management with distributed teams
-
-# Step 2: Prepare for client interviews
+# Interview Guide: Product management with distributed teams
 
 ## Introduction
 
